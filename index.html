@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAREN CHEMISTRY | CHEMISTRY WITH AI</title>
+    <!-- Professional Google Font -->
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    
+    <style>
+        /* --- DESIGN VARIABLES --- */
+        :root {
+            --primary-color: #1a2a3a;
+            --accent-color: #3498db;
+            --bg-color: #f0f3f5;
+            --white: #ffffff;
+            --text-muted: #666;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--primary-color);
+            line-height: 1.6;
+        }
+
+        /* --- HEADER & NAVIGATION --- */
+        header {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 0.95rem;
+            font-weight: 400;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            background: linear-gradient(135deg, #1a2a3a 0%, #2980b9 100%);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 { margin: 0; font-size: 2.5rem; }
+        .hero p { opacity: 0.9; font-weight: 300; }
+
+        /* --- MAIN CONTENT --- */
+        .container {
+            max-width: 1200px;
+            margin: -40px auto 40px;
+            padding: 40px;
+            background: var(--white);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        /* --- SEARCH (GOOGLE STYLE) --- */
+        .search-container {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .search-bar {
+            width: 80%;
+            max-width: 600px;
+            padding: 14px 25px;
+            border-radius: 30px;
+            border: 1px solid #dfe1e5;
+            font-size: 1rem;
+            outline: none;
+            transition: box-shadow 0.3s;
+        }
+
+        .search-bar:focus {
+            box-shadow: 0 1px 6px rgba(32,33,36,0.28);
+            border-color: transparent;
+        }
+
+        /* --- GRID SYSTEM --- */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            padding: 25px;
+            border: 1px solid #f0f0f0;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            border-color: var(--accent-color);
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: var(--accent-color);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background: #111;
+            color: #777;
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 0.85rem;
+        }
+
+        /* --- UTILITY --- */
+        .tag {
+            background: #e1f5fe;
+            color: #0288d1;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Professional Navigation Bar -->
+    <header>
+        <div class="logo">🧪 NAREN CHEMISTRY WITH AI</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#books">Books</a>
+            <a href="#elements">Elements</a>
+            <a href="#research">Research</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Visual Hero Area -->
+    <section class="hero">
+        <h1>Chemical Excellence</h1>
+        <p>The Digital Resource for Professional Chemists & Scholars</p>
+    </section>
+
+    <!-- Main Content Container -->
+    <div class="container">
+        
+        <!-- Google-inspired Search Section -->
+        <div class="search-container">
+            <input type="text" class="search-bar" placeholder="Search for compounds, reactions, or textbooks...">
+        </div>
+
+        <div class="grid">
+            <!-- Feature 1: Digital Library -->
+            <div class="card" id="books">
+                <span class="tag">Academic</span>
+                <h3>Digital Book Bank</h3>
+                <p>Access our curated collection of organic and inorganic chemistry textbooks and journals.</p>
+            </div>
+
+            <!-- Feature 2: Lab Protocols -->
+            <div class="card">
+                <span class="tag">Laboratory</span>
+                <h3>Research Protocols</h3>
+                <p>Standardized safety measures and experimental procedures for high-level synthesis.</p>
+            </div>
+
+            <!-- Feature 3: Data Analysis -->
+            <div class="card">
+                <span class="tag">Analysis</span>
+                <h3>Spectroscopy Data</h3>
+                <p>Comprehensive NMR, IR, and Mass Spectrometry databases for compound verification.</p>
+            </div>
+        </div>
+
+        <div style="margin-top: 50px; border-top: 1px solid #eee; padding-top: 20px;">
+            <h3>Quick Access</h3>
+            <p>Welcome to the <strong>Books</strong> portal. Use the search bar above to locate specific chemistry volumes.</p>
+        </div>
+    </div>
+
+    <!-- Footer Area -->
+    <footer>
+        <p>&copy; 2026 ChemPro Professional Portal. Developed with precision for Molecular Science.</p>
+    </footer>
+
+</body>
+</html>
